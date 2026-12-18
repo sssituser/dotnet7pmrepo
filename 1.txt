@@ -1,0 +1,16 @@
+using System;
+
+Namespace Test{
+
+	class Login{
+		public void SignIn(string username , string password){
+			if(username=="admin" && password = "1234"){
+				Console.WriteLine("Login Success...")
+			}else{
+				Console.WriteLine("Login Failed...")
+				
+			}
+		}
+	}
+
+}
