@@ -13,6 +13,10 @@ Namespace Test{
 				
 			}
 		}
+		class Register{
+			public void Register(){
+			
+		}
 	}
 
 }
