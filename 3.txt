@@ -7,6 +7,7 @@ dsafdfsfa
 342423443242
 4242343242
 }
+<<<<<<< Updated upstream
 
 
 
@@ -15,3 +16,13 @@ story2
 3243243242
 2343243243244
 2342432424243244
+=======
+//story-1
+class ChangePassword{
+dsafsafsfsfsf
+sdfasfsa
+fsasadf
+dsfasf
+safsfsfsd
+}
+>>>>>>> Stashed changes
